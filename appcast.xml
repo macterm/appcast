@@ -1447,15 +1447,15 @@
       <enclosure url="https://github.com/thdxg/macterm/releases/download/v1.34.0-beta.2/Macterm-1.34.0-beta.2.dmg" type="application/octet-stream" sparkle:edSignature="EoLOxRyrVY5OGaap+6RRGUTIIfo9iio4b8VwCtI2XwWx9ZNOQTa7BeVg3coSAavsDRAyIek0YRBcYIfMVMGABg==" length="28129897" />
     </item>
     <item>
-      <title>Macterm 1.34.0-tip.1241 (tip)</title>
-      <pubDate>Fri, 11 Dec 2026 21:32:19 +0000</pubDate>
+      <title>Macterm 1.34.0-tip.1245 (tip)</title>
+      <pubDate>Fri, 11 Dec 2026 23:12:56 +0000</pubDate>
       <sparkle:channel>tip</sparkle:channel>
-      <sparkle:version>1.34.0.2.1241</sparkle:version>
-      <sparkle:shortVersionString>1.34.0-tip.1241</sparkle:shortVersionString>
+      <sparkle:version>1.34.0.2.1245</sparkle:version>
+      <sparkle:shortVersionString>1.34.0-tip.1245</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:releaseNotesLink>https://macterm.thdxg.dev/notes/tip.html</sparkle:releaseNotesLink>
       <link>https://github.com/macterm/macterm/releases/tag/tip</link>
-      <enclosure url="https://github.com/macterm/macterm/releases/download/tip/Macterm-1.34.0-tip.1241.dmg" type="application/octet-stream" sparkle:edSignature="t6Qwr2hUB7ARDCHBZSQBzpTLFCh2YK0vdzrEQ1Djyu9nyPw86uxXBZn8cf4K4s3ExML7vlbHb9hyjPrrmBTVCg==" length="38924999" />
+      <enclosure url="https://github.com/macterm/macterm/releases/download/tip/Macterm-1.34.0-tip.1245.dmg" type="application/octet-stream" sparkle:edSignature="j6dc1ROE5LIuNgyGQwGJ1AlkXmTSNo2ykDK6s5gz4lQ2y/SX65hpVqES2iYHd2/J43n8yYgd7SrR5Cosh0RwAw==" length="38916824" />
     </item>
   </channel>
 </rss>
